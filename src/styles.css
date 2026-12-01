@@ -1,0 +1,89 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-display: "Oswald", sans-serif;
+  --font-sans: "Barlow", sans-serif;
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-steel: var(--steel);
+  --color-steel-foreground: var(--steel-foreground);
+  --color-overlay: var(--overlay);
+}
+
+:root {
+  --radius: 0.25rem;
+  --background: oklch(0.975 0.004 85);
+  --foreground: oklch(0.2 0.01 260);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.2 0.01 260);
+  --primary: oklch(0.84 0.17 85);
+  --primary-foreground: oklch(0.18 0.01 260);
+  --secondary: oklch(0.93 0.008 85);
+  --secondary-foreground: oklch(0.2 0.01 260);
+  --muted: oklch(0.94 0.006 85);
+  --muted-foreground: oklch(0.48 0.012 260);
+  --accent: oklch(0.84 0.17 85);
+  --accent-foreground: oklch(0.18 0.01 260);
+  --border: oklch(0.88 0.008 85);
+  --input: oklch(0.88 0.008 85);
+  --ring: oklch(0.84 0.17 85);
+  --steel: oklch(0.22 0.012 260);
+  --steel-foreground: oklch(0.96 0.005 85);
+  --overlay: oklch(0.12 0.01 260 / 0.92);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4 { font-family: var(--font-display); text-transform: uppercase; letter-spacing: 0.02em; }
+}
+
+/* Construction motifs */
+@utility hazard-stripe {
+  background-image: repeating-linear-gradient(-45deg, var(--primary) 0 14px, var(--steel) 14px 28px);
+}
+@utility blueprint-grid {
+  background-image:
+    linear-gradient(color-mix(in oklab, var(--steel-foreground) 7%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in oklab, var(--steel-foreground) 7%, transparent) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+@utility hero-shade {
+  background: linear-gradient(90deg, oklch(0.12 0.01 260 / 0.9) 0%, oklch(0.12 0.01 260 / 0.55) 55%, oklch(0.12 0.01 260 / 0.2) 100%);
+}
+@utility rivet {
+  &::before, &::after {
+    content: "";
+    position: absolute;
+    top: 10px;
+    width: 8px; height: 8px; border-radius: 9999px;
+    background: var(--muted-foreground);
+    opacity: 0.5;
+  }
+  &::before { left: 10px; }
+  &::after { right: 10px; }
+}
