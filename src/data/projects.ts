@@ -51,6 +51,8 @@ export const projects: Project[] = [
   p("smakal", "shivalingappa-makal", { title: "Residence at JP Nagar 8th Phase", category: "residential", location: "JP Nagar 8th Phase, Bengaluru", client: "Mr. Shivalingappa Makal", architect: "Mahan Architects, Jayanagar, Bengaluru" }),
   p("prakash", "jp-nagar-prakash", { title: "Residence at JP Nagar 8th Phase", category: "residential", location: "JP Nagar 8th Phase, Bengaluru", client: "Mr. Prakash" }),
   p("rmakal", "rajashekhar-makal", { title: "Residence at JP Nagar 8th Phase", category: "residential", location: "JP Nagar 8th Phase, Bengaluru", client: "Mr. Rajashekhar Makal", architect: "Mahan Architects, Jayanagar, Bengaluru" }),
+  // shortcut: placeholder text until project details are provided
+  p("valley", "valley-school", { title: "Valley School", category: "commercial", location: "Location to be updated", summary: "Project details coming soon." }),
   p("mandir", "narayana-guru-mandir", { title: "Sri Narayana Guru Mandir", category: "commercial", location: "Near Meenakshi Temple, Bengaluru", architect: "Mahan Architects, Jayanagar, Bengaluru", summary: "Temple construction near Meenakshi Temple." }),
 
   // Other completed projects (no photos yet)
