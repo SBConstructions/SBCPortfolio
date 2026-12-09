@@ -57,7 +57,7 @@ export const projects: Project[] = [
   p("mandir", "narayana-guru-mandir", { title: "Sri Narayana Guru Mandir", category: "commercial", location: "Near Meenakshi Temple, Bengaluru", architect: "Mahan Architects, Jayanagar, Bengaluru", summary: "Temple construction near Meenakshi Temple." }),
 
   // Other completed projects (no photos yet)
-  p("attur", "dasarahalli-sunil-attur", { title: "Residence at Dasarahalli", category: "residential", location: "Dasarahalli, Bengaluru", client: "Mr. Sunil Attur", architect: "Prashanth, Naik Associates, Karnataka Layout, Bengaluru" }),
+  p("attur", "dasarahalli-sunil-attur", { title: "Residence at Dasarahalli", category: "residential", location: "Dasarahalli, Bengaluru", client: "Mr. Sunil Attur", architect: "Mr. Prashanth, Naik Associates, Karnataka Layout, Bengaluru" }),
   p("manjunath", null, { title: "Residence at Harihara", category: "residential", location: "Harihara", client: "Mr. Manjunath K", architect: "SB Constructions" }),
   p("girish", null, { title: "Residence at Shivamogga", category: "residential", location: "Shivamogga", client: "Mr. Girish", architect: "SB Constructions" }),
   p("narasimha", null, { title: "Residence at Nagarbhavi", category: "residential", location: "Nagarbhavi, Bengaluru", client: "Mr. Narasimha Murthy", architect: "Sridhar Mohrab, Prerana Architects" }),
