@@ -21,6 +21,7 @@ export interface Project {
   client?: string;
   architect?: string;
   summary?: string;
+  ongoing?: boolean;
   photos: string[];
 }
 
@@ -42,41 +43,71 @@ export const projects: Project[] = [
   p("jakkur", "jakkur", { title: "Residence at Jakkur", category: "residential", location: "Jakkur, Bengaluru", client: "Mr. Avinash", architect: "Naveen, Envisage", summary: "Residential project for Mr. Avinash at Jakkur, Bengaluru." }),
   p("upkar", "upkar-layout", { title: "Residence at Upkar Layout", category: "residential", location: "Upkar Layout, Bengaluru", client: "Mrs. Madhu C B", architect: "Prashanth, Naik Associates" }),
   p("ullal", "ullal", { title: "Residence at Ullal", category: "residential", location: "Ullal, Bengaluru", client: "Mr. Mahesh", architect: "Prashanth, Naik Associates" }),
-  p("dibbadahalli", "dibbadahalli", { title: "Villa at Dibbadahalli", category: "residential", location: "Dibbadahalli", architect: "Prashanth, Naik Associates", summary: "A luxurious villa with a landscaped garden, spacious parking and a well-designed interior — multiple bedrooms, a pooja room, a study and an open terrace, offering both comfort and functionality." }),
+  p("dibbadahalli", "dibbadahalli", { title: "Villa at Davangere", category: "residential", location: "Davangere", client: "Mr. Basappa Dibbadahalli", architect: "Prashanth, Naik Associates", summary: "A luxurious villa with a landscaped garden, spacious parking and a well-designed interior — multiple bedrooms, a pooja room, a study and an open terrace, offering both comfort and functionality." }),
   p("usha", "jp-nagar-usha-harish", { title: "Residence at JP Nagar", category: "residential", location: "JP Nagar, Bengaluru", client: "Mrs. Usha Harish", architect: "Snehal, Paper Planes Architects" }),
-  p("yelahanka", "yelahanka", { title: "Residence at Yelahanka", category: "residential", location: "Yelahanka, Bengaluru", client: "Mr. S K Iyer", architect: "Anmol Associates, Bengaluru", summary: "Constructed a residential home for Mr. S K Iyer at Yelahanka, Bengaluru." }),
+  p("yelahanka", "yelahanka", { title: "Residence at Yelahanka", category: "residential", location: "Yelahanka, Bengaluru", client: "Mr. S K Iyer", architect: "Mr. Prabhu Patil, Anmol Associates", summary: "Constructed a residential home for Mr. S K Iyer at Yelahanka, Bengaluru." }),
   p("jatin", "jatin-goel", { title: "Residence for Mr. Jatin Goel", category: "residential", location: "Bengaluru", client: "Mr. Jatin Goel", architect: "Sanjay Jain, Tropic Responses" }),
   p("jagadeesh", "jp-nagar-jagadeesh", { title: "Residence at JP Nagar", category: "residential", location: "JP Nagar, Bengaluru", client: "Mr. Jagadeesh" }),
   p("devanahalli", "devanahalli", { title: "Residence at Devanahalli", category: "residential", location: "Devanahalli", client: "Dr. Aravindh", architect: "Mahan Architects, Jayanagar, Bengaluru" }),
   p("smakal", "shivalingappa-makal", { title: "Residence at JP Nagar 8th Phase", category: "residential", location: "JP Nagar 8th Phase, Bengaluru", client: "Mr. Shivalingappa Makal", architect: "Mahan Architects, Jayanagar, Bengaluru" }),
   p("prakash", "jp-nagar-prakash", { title: "Residence at JP Nagar 8th Phase", category: "residential", location: "JP Nagar 8th Phase, Bengaluru", client: "Mr. Prakash" }),
   p("rmakal", "rajashekhar-makal", { title: "Residence at JP Nagar 8th Phase", category: "residential", location: "JP Nagar 8th Phase, Bengaluru", client: "Mr. Rajashekhar Makal", architect: "Mahan Architects, Jayanagar, Bengaluru" }),
-  // shortcut: placeholder text until project details are provided
-  p("valley", "valley-school", { title: "Valley School", category: "commercial", location: "Location to be updated", summary: "Project details coming soon." }),
+  p("valley", "valley-school", { title: "The Valley School", category: "commercial", location: "Kanakapura Road, Bengaluru", architect: "Mr. Ajit Vargheese" }),
   p("mandir", "narayana-guru-mandir", { title: "Sri Narayana Guru Mandir", category: "commercial", location: "Near Meenakshi Temple, Bengaluru", architect: "Mahan Architects, Jayanagar, Bengaluru", summary: "Temple construction near Meenakshi Temple." }),
 
   // Other completed projects (no photos yet)
-  p("attur", null, { title: "Residence at Dasarahalli", category: "residential", location: "Dasarahalli, Bengaluru", client: "Mr. Sunil Attur", architect: "Prashanth, Naik Associates, Karnataka Layout, Bengaluru" }),
+  p("attur", "dasarahalli-sunil-attur", { title: "Residence at Dasarahalli", category: "residential", location: "Dasarahalli, Bengaluru", client: "Mr. Sunil Attur", architect: "Prashanth, Naik Associates, Karnataka Layout, Bengaluru" }),
   p("manjunath", null, { title: "Residence at Harihara", category: "residential", location: "Harihara", client: "Mr. Manjunath K", architect: "SB Constructions" }),
   p("girish", null, { title: "Residence at Shivamogga", category: "residential", location: "Shivamogga", client: "Mr. Girish", architect: "SB Constructions" }),
   p("narasimha", null, { title: "Residence at Nagarbhavi", category: "residential", location: "Nagarbhavi, Bengaluru", client: "Mr. Narasimha Murthy", architect: "Sridhar Mohrab, Prerana Architects" }),
-  p("saiprasad", null, { title: "Residence at Kanakapura Road", category: "residential", location: "Kanakapura Road, Bengaluru", client: "Mr. Saiprasad Nayak", architect: "Rach & Sekhar Associates" }),
-  p("ashok", null, { title: "Residence at JP Nagar 2nd Phase", category: "residential", location: "JP Nagar 2nd Phase, Bengaluru", client: "Mr. Ashok" }),
+  p("saiprasad", null, { title: "Residence at Talgatpura", category: "residential", location: "Talgatpura, Bengaluru", client: "Mr. Sai Prasad Nayak", architect: "Mr. Satish and Mr. Prabhu" }),
+  p("ashok", null, { title: "Residence at JP Nagar 2nd Phase", category: "residential", location: "JP Nagar 2nd Phase, Bengaluru", client: "Mr. Ashok", architect: "Mr. Girish and Dupa" }),
   p("pushpavathy", null, { title: "Residence at Banaswadi", category: "residential", location: "Banaswadi, Bengaluru", client: "Mrs. Pushpavathy", architect: "Mahan Architects" }),
   p("asha", null, { title: "Residence at Rajanukunte", category: "residential", location: "Rajanukunte", client: "Asha", architect: "RK Consultants" }),
-  p("meena", null, { title: "Residence at Indiranagar", category: "residential", location: "Indiranagar, Bengaluru", client: "Meena", architect: "Vivek, Envisage" }),
+  p("meena", null, { title: "Industrial Project at Indiranagar", category: "industrial", location: "Indiranagar, Bengaluru", client: "Meena", architect: "Vivek, Envisage" }),
   p("manjappa", null, { title: "Residence at Shivamogga", category: "residential", location: "Shivamogga", client: "Manjappa", architect: "SB Constructions" }),
+  p("manjunath-c", "sahakarnagar-manjunath-c", { title: "Residence at Sahakarnagar", category: "residential", location: "Sahakarnagar, Bengaluru", client: "Mr. Manjunath C" }),
+  p("ashok-sharoff", null, { title: "Residence at Anandnagar", category: "residential", location: "Anandnagar, Bengaluru", client: "Mr. Ashok Sharoff", architect: "Mr. Satish and Mr. Prabhu Patil" }),
+  p("hemdev", "hulimavu-hemdev", { title: "Residence at Hulimavu", category: "residential", location: "Hulimavu, Bengaluru", client: "Mr. Hemdev", architect: "Mr. Prabhu Patil, Anmol Associates" }),
+  p("kalyan", null, { title: "Residence at Mantri Lakeview", category: "residential", location: "Mantri Lakeview", client: "Mr. Kalyan", architect: "Mr. Harsha Naik, Envisage" }),
+  p("madhu-woodys", null, { title: "Residence at Talgatpura", category: "residential", location: "Talgatpura, Bengaluru", client: "Mr. Madhu Woodys", architect: "Mr. Vageesh Naganur" }),
+  p("sharad-arora", "koramangala-sharad-arora", { title: "Residence at Koramangala", category: "residential", location: "Koramangala, Bengaluru", client: "Mr. Sharad Arora", architect: "Mr. Satish, RSA Architects" }),
+  p("anand-math", "jp-nagar-anand-math", { title: "Residence at JP Nagar", category: "residential", location: "JP Nagar, Bengaluru", client: "Mr. Anand S Math", architect: "Mr. Prashanth Naik, Naik Associates" }),
+  p("vinay-shettar", "hegde-nagar-vinay-shettar", { title: "Residence at Hegde Nagar", category: "residential", location: "Hegde Nagar, Bengaluru", client: "Mr. Vinay Shettar", architect: "Mr. Guru Hiremath" }),
+  p("jyothi-shettar", null, { title: "Residence at Hegde Nagar", category: "residential", location: "Hegde Nagar, Bengaluru", client: "Mrs. Jyothi Shettar", architect: "Mr. Guru Hiremath" }),
+  p("raghavendra-rao", null, { title: "Residence at Kempapura", category: "residential", location: "Kempapura, Bengaluru", client: "Mr. Raghavendra Rao", architect: "Mr. Prashanth Naik, Naik Associates" }),
+  p("kumar", "kurubarahalli-kumar", { title: "Residence at Kurubarahalli", category: "residential", location: "Kurubarahalli, Bengaluru", client: "Mr. Kumar", architect: "Mr. Rajesh Mahan, Mahan Architects" }),
+  p("pritesh-salian", null, { title: "Residence at Visvesvaraya Layout", category: "residential", location: "Visvesvaraya Layout, Bengaluru", client: "Mr. Pritesh Salian", architect: "SB Constructions" }),
+  p("sunil-kengeri", null, { title: "Residence at Kengeri", category: "residential", location: "Kengeri, Bengaluru", client: "Mr. Sunil", architect: "SB Constructions" }),
+  p("ravi", "kr-puram-ravi", { title: "Residence at KR Puram", category: "residential", location: "KR Puram, Bengaluru", client: "Dr. Ravi", architect: "Mr. Shrireesh Madalagi" }),
+  p("manjunath-dj", null, { title: "Residence at Kannur", category: "residential", location: "Kannur", client: "Mr. Manjunath DJ" }),
+  p("manjunath-horatti", null, { title: "Residence at Kannur", category: "residential", location: "Kannur", client: "Mr. Manjunath Horatti", architect: "SB Constructions" }),
+  p("rudraswamy", null, { title: "Residence at Anchepalya", category: "residential", location: "Anchepalya, Bengaluru", client: "Mr. Rudraswamy", architect: "SB Constructions" }),
+  p("raghavendra-bt", null, { title: "Residence at Jakkur", category: "residential", location: "Jakkur, Bengaluru", client: "Mr. Raghavendra BT" }),
+  p("vageesh", null, { title: "Residence at RR Nagar", category: "residential", location: "RR Nagar, Bengaluru", client: "Mr. Vageesh", architect: "Mr. Vageesh" }),
+  p("sandeep-prasanna", null, { title: "Residence at Kamala Nagar", category: "residential", location: "Kamala Nagar, Bengaluru", client: "Mr. Sandeep and Mr. Prasanna", architect: "SB Constructions" }),
   p("quest", null, { title: "Salarpuria Quest", category: "commercial", location: "Sadashiva Nagar, Bengaluru", client: "Goel Infrastructure Pvt. Ltd." }),
   p("lavelle", null, { title: "Salarpuria Lavelle", category: "commercial", location: "Richmond Circle, Bengaluru", client: "Goel Infrastructure Pvt. Ltd." }),
   p("svc", null, { title: "SVC Bank", category: "commercial", location: "Chandra Layout, Bengaluru", client: "SVC Bank", architect: "Prashanth, Naik Associates" }),
   p("tap", null, { title: "Industrial Project at Peenya", category: "industrial", location: "Peenya, Bengaluru", client: "TAP", architect: "Prashanth, Naik Associates" }),
   p("deion", null, { title: "Industrial Project at Herohalli", category: "industrial", location: "Herohalli, Bengaluru", client: "DE-ion Systems", architect: "DE-ion Systems" }),
-  p("warehouse", null, { title: "Warehouse at New Timber Yard Layout", category: "industrial", location: "New Timber Yard Layout, Bengaluru", client: "Usha Harish", architect: "RK Consultants" }),
+  p("warehouse", "new-timber-yard", { title: "Warehouse at New Timber Yard Layout", category: "industrial", location: "New Timber Yard Layout, Bengaluru", client: "Usha Harish", architect: "RK Consultants" }),
+  p("vhpl", null, { title: "Industrial Project at Ranebennur", category: "industrial", location: "Ranebennur", client: "VHPL", architect: "DE-Ion Systems", summary: "Built ETP tanks." }),
+  p("tokai", null, { title: "Industrial Project at Harohalli", category: "industrial", location: "Harohalli", client: "Tokai Rubber Factory", architect: "DE-Ion Systems", summary: "Built ETP." }),
+  p("kawasaki", null, { title: "Industrial Project at Harohalli", category: "industrial", location: "Harohalli", client: "Kawasaki Manufacturing", architect: "DE-Ion Systems", summary: "Built ETP." }),
+  p("glasstronics", null, { title: "Industrial Project at Nelamangala", category: "industrial", location: "Nelamangala", client: "Glasstronics Unit II" }),
+  p("metal-extrusions", null, { title: "Industrial Project at Peenya", category: "industrial", location: "Peenya, Bengaluru", client: "Metal Extrusions", architect: "SV Consultants" }),
+  p("malnad", null, { title: "STP at Malnad Hospital", category: "industrial", location: "Shivamogga", client: "Malnad Hospital", summary: "Built STP tank." }),
+
+  // Ongoing projects
+  p("girinagar", "girinagar", { title: "Residence at Girinagar", category: "residential", location: "Girinagar, Bengaluru", client: "Mrs. Harshini and Mr. Amit", architect: "Mr. Naveen, Envisage Architects", ongoing: true }),
+  p("poornima", null, { title: "Residence at Devanahalli", category: "residential", location: "Devanahalli", client: "Mrs. Poornima", architect: "Mrs. Prathima", ongoing: true }),
+  p("prashanth-naik", "yelahanka-prashanth-naik", { title: "Residence at Yelahanka", category: "residential", location: "Yelahanka, Bengaluru", client: "Mr. Prashanth Naik", architect: "Mr. Prashanth Naik, Naik Associates", ongoing: true }),
 ];
 
 export const company = {
   name: "S B Constructions",
-  tagline: "Building the Future, One Project at a Time",
+  tagline: "Building the Future",
   email: "sbc_db@yahoo.co.in",
   phone: "+91 98456 96690",
   about:

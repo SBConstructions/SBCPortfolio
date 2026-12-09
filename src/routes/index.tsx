@@ -1,10 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { HardHat, Home, Factory, Building2, Phone, Mail, Construction, Hammer, MapPin, User, PencilRuler } from "lucide-react";
-import { categories, projects, hero, company, type Category } from "@/data/projects";
+import { categories, projects as all, hero, company, type Category, type Project } from "@/data/projects";
 import { ProjectCard } from "@/components/ProjectCard";
 import logo from "@/assets/about/logo.png";
-import founder from "@/assets/about/founder.png";
+import founder from "@/assets/about/founder.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -20,8 +20,10 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
+const projects = all.filter((p) => !p.ongoing);
+const ongoing = all.filter((p) => p.ongoing);
 const icons = { residential: Home, industrial: Factory, commercial: Building2 };
-const navLinks = [["about", "About"], ["services", "Services"], ["projects", "Projects"], ["contact", "Contact"]];
+const navLinks = [["about", "About"], ["services", "Services"], ["ongoing", "Ongoing"], ["projects", "Projects"], ["contact", "Contact"]];
 
 function Index() {
   const [filter, setFilter] = useState<Category | "all">("all");
@@ -61,12 +63,12 @@ function Index() {
           <p className="font-display text-xs uppercase tracking-[0.3em] text-muted-foreground">About us</p>
           <h2 className="mt-1 text-4xl font-bold">{company.name}</h2>
           <p className="mt-6 text-lg leading-relaxed text-muted-foreground">{company.about}</p>
+          <img src={logo} alt="S B Constructions logo" className="mx-auto mt-8 h-40 w-auto" />
         </div>
         <div className="flex flex-col items-center rounded-md border bg-card p-8 text-center shadow-sm">
-          <img src={logo} alt="S B Constructions logo" className="h-28 w-auto" />
-          <div className="hazard-stripe my-6 h-1.5 w-full" />
           <p className="font-display text-xs uppercase tracking-[0.3em] text-muted-foreground">Meet the founder</p>
-          <img src={founder} alt={company.founder.name} className="mt-4 h-32 w-32 rounded-full border-2 border-steel object-cover" />
+          <img src={founder} alt={company.founder.name} className="mt-4 h-44 w-44 rounded-full border-2 border-steel object-cover" />
+          <div className="hazard-stripe mt-6 h-1.5 w-full" />
           <h3 className="mt-4 text-xl font-semibold">{company.founder.name}</h3>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{company.founder.bio}</p>
         </div>
@@ -83,6 +85,29 @@ function Index() {
             ))}
           </div>
         </div>
+      </section>
+
+      <section id="ongoing" className="mx-auto max-w-7xl scroll-mt-24 px-6 pt-20">
+        <div className="mb-8 border-l-4 border-primary pl-5">
+          <p className="flex items-center gap-2 font-display text-xs uppercase tracking-[0.3em] text-muted-foreground"><Construction className="h-4 w-4" /> {ongoing.length} under construction</p>
+          <h2 className="mt-1 text-4xl font-bold">Ongoing Projects</h2>
+        </div>
+        {categories.map((c) => {
+          const list = ongoing.filter((p) => p.category === c.id);
+          const withPhotos = list.filter((p) => p.photos.length > 0);
+          const others = list.filter((p) => p.photos.length === 0);
+          return list.length > 0 && (
+            <div key={c.id} className="mb-10">
+              <h3 className="mb-4 text-xl font-semibold">{c.label}</h3>
+              {withPhotos.length > 0 && (
+                <div className="mb-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                  {withPhotos.map((p) => <ProjectCard key={p.id} project={p} />)}
+                </div>
+              )}
+              {others.length > 0 && <ProjectList list={others} />}
+            </div>
+          );
+        })}
       </section>
 
       <div id="projects" className="sticky top-[76px] z-30 scroll-mt-24 border-b bg-background/95 backdrop-blur">
@@ -119,18 +144,7 @@ function Index() {
               {others.length > 0 && (
                 <>
                   {withPhotos.length > 0 && <h3 className="mb-4 mt-12 text-xl font-semibold">Other completed projects</h3>}
-                  <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                    {others.map((p) => (
-                      <li key={p.id} className="rounded-sm border bg-card p-4 shadow-sm">
-                        <p className="font-semibold">{p.title}</p>
-                        <div className="mt-2 space-y-1 text-sm text-muted-foreground">
-                          <p className="flex items-center gap-1"><MapPin className="h-3.5 w-3.5 shrink-0" />{p.location}</p>
-                          {p.client && <p className="flex items-center gap-1"><User className="h-3.5 w-3.5 shrink-0" />{p.client}</p>}
-                          {p.architect && <p className="flex items-center gap-1"><PencilRuler className="h-3.5 w-3.5 shrink-0" />{p.architect}</p>}
-                        </div>
-                      </li>
-                    ))}
-                  </ul>
+                  <ProjectList list={others} />
                 </>
               )}
             </section>
@@ -153,5 +167,23 @@ function Index() {
         <p className="border-t border-steel-foreground/10 py-5 text-center text-xs opacity-60">© {new Date().getFullYear()} {company.name}. All rights reserved.</p>
       </footer>
     </div>
+  );
+}
+
+function ProjectList({ list }: { list: Project[] }) {
+  return (
+    <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {list.map((p) => (
+        <li key={p.id} className="rounded-sm border bg-card p-4 shadow-sm">
+          <p className="font-semibold">{p.title}</p>
+          <div className="mt-2 space-y-1 text-sm text-muted-foreground">
+            <p className="flex items-center gap-1"><MapPin className="h-3.5 w-3.5 shrink-0" />{p.location}</p>
+            {p.client && <p className="flex items-center gap-1"><User className="h-3.5 w-3.5 shrink-0" />{p.client}</p>}
+            {p.architect && <p className="flex items-center gap-1"><PencilRuler className="h-3.5 w-3.5 shrink-0" />{p.architect}</p>}
+            {p.summary && <p>{p.summary}</p>}
+          </div>
+        </li>
+      ))}
+    </ul>
   );
 }
