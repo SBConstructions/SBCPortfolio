@@ -45,6 +45,9 @@ export const projects: Project[] = [
   p("ullal", "ullal", { title: "Residence at Ullal", category: "residential", location: "Ullal, Bengaluru", client: "Mr. Mahesh", architect: "Mr. Prashanth, Naik Associates" }),
   p("dibbadahalli", "dibbadahalli", { title: "Villa at Davangere", category: "residential", location: "Davangere", client: "Mr. Basappa Dibbadahalli", architect: "Mr. Prashanth, Naik Associates", summary: "A luxurious villa with a landscaped garden, spacious parking and a well-designed interior — multiple bedrooms, a pooja room, a study and an open terrace, offering both comfort and functionality." }),
   p("usha", "jp-nagar-usha-harish", { title: "Residence at JP Nagar", category: "residential", location: "JP Nagar, Bengaluru", client: "Mrs. Usha Harish", architect: "Snehal, Paper Planes Architects" }),
+  p("sunil-kengeri", "sunil-kengeri", { title: "Residence at Kengeri", category: "residential", location: "Kengeri, Bengaluru", client: "Mr. Sunil", architect: "SB Constructions" }),
+  p("krishna-goel", "karishma-hills-krishna-goel", { title: "Residence at Karishma Hills", category: "residential", location: "Karishma Hills, Bengaluru", client: "Mr. Krishna Goel", architect: "Naveen, Envisage" }),
+  p("ram-mohan", "yelahanka-ram-mohan", { title: "Villa at Yelahanka", category: "residential", location: "Yelahanka, Bengaluru", client: "Mr. Ram Mohan", architect: "Nikhil Nivas Architects" }),
   p("yelahanka", "yelahanka", { title: "Residence at Yelahanka", category: "residential", location: "Yelahanka, Bengaluru", client: "Mr. S K Iyer", architect: "Mr. Prabhu Patil, Anmol Associates", summary: "Constructed a residential home for Mr. S K Iyer at Yelahanka, Bengaluru." }),
   p("santosh-karki", "banashankari-santosh-karki", { title: "Residence at Banashankari", category: "residential", location: "Banashankari, Bengaluru", client: "Mr. Santosh Karki", architect: "Mr. Satish and Mr. Prabhu" }),
   p("jatin", "jatin-goel", { title: "Residence for Mr. Jatin Goel", category: "residential", location: "Bengaluru", client: "Mr. Jatin Goel", architect: "Sanjay Jain, Tropic Responses" }),
@@ -79,7 +82,6 @@ export const projects: Project[] = [
   p("raghavendra-rao", null, { title: "Residence at Kempapura", category: "residential", location: "Kempapura, Bengaluru", client: "Mr. Raghavendra Rao", architect: "Mr. Prashanth Naik, Naik Associates" }),
   p("kumar", "kurubarahalli-kumar", { title: "Residence at Kurubarahalli", category: "residential", location: "Kurubarahalli, Bengaluru", client: "Mr. Kumar", architect: "Mr. Rajesh Mahan, Mahan Architects" }),
   p("pritesh-salian", null, { title: "Residence at Visvesvaraya Layout", category: "residential", location: "Visvesvaraya Layout, Bengaluru", client: "Mr. Pritesh Salian", architect: "SB Constructions" }),
-  p("sunil-kengeri", null, { title: "Residence at Kengeri", category: "residential", location: "Kengeri, Bengaluru", client: "Mr. Sunil", architect: "SB Constructions" }),
   p("ravi", "kr-puram-ravi", { title: "Residence at KR Puram", category: "residential", location: "KR Puram, Bengaluru", client: "Dr. Ravi", architect: "Mr. Shrireesh Madalagi" }),
   p("manjunath-dj", null, { title: "Residence at Kannur", category: "residential", location: "Kannur", client: "Mr. Manjunath DJ" }),
   p("manjunath-horatti", null, { title: "Residence at Kannur", category: "residential", location: "Kannur", client: "Mr. Manjunath Horatti", architect: "SB Constructions" }),
@@ -102,7 +104,7 @@ export const projects: Project[] = [
 
   // Ongoing projects
   p("girinagar", "girinagar", { title: "Residence at Girinagar", category: "residential", location: "Girinagar, Bengaluru", client: "Mrs. Harshini and Mr. Amit", architect: "Mr. Naveen, Envisage Architects", ongoing: true }),
-  p("poornima", null, { title: "Residence at Devanahalli", category: "residential", location: "Devanahalli", client: "Mrs. Poornima", architect: "Mrs. Prathima", ongoing: true }),
+  p("poornima", "devanahalli-poornima", { title: "Residence at Devanahalli", category: "residential", location: "Devanahalli", client: "Mrs. Poornima", architect: "Mrs. Prathima", ongoing: true }),
   p("prashanth-naik", "yelahanka-prashanth-naik", { title: "Residence at Yelahanka", category: "residential", location: "Yelahanka, Bengaluru", client: "Mr. Prashanth Naik", architect: "Mr. Prashanth Naik, Naik Associates", ongoing: true }),
 ];
 
