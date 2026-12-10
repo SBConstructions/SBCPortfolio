@@ -87,7 +87,7 @@ export const projects: Project[] = [
   p("manjunath-horatti", null, { title: "Residence at Kannur", category: "residential", location: "Kannur", client: "Mr. Manjunath Horatti", architect: "SB Constructions" }),
   p("rudraswamy", null, { title: "Residence at Anchepalya", category: "residential", location: "Anchepalya, Bengaluru", client: "Mr. Rudraswamy", architect: "SB Constructions" }),
   p("raghavendra-bt", null, { title: "Residence at Jakkur", category: "residential", location: "Jakkur, Bengaluru", client: "Mr. Raghavendra BT" }),
-  p("vageesh", null, { title: "Residence at RR Nagar", category: "residential", location: "RR Nagar, Bengaluru", client: "Mr. Vageesh", architect: "Mr. Vageesh" }),
+  p("vageesh", null, { title: "Residence at RR Nagar", category: "residential", location: "RR Nagar, Bengaluru", client: "Mr. Vageesh Naganur", architect: "Mr. Vageesh Naganur" }),
   p("sandeep-prasanna", null, { title: "Residence at Kamala Nagar", category: "residential", location: "Kamala Nagar, Bengaluru", client: "Mr. Sandeep and Mr. Prasanna", architect: "SB Constructions" }),
   p("quest", null, { title: "Salarpuria Quest", category: "commercial", location: "Sadashiva Nagar, Bengaluru", client: "Goel Infrastructure Pvt. Ltd." }),
   p("lavelle", null, { title: "Salarpuria Lavelle", category: "commercial", location: "Richmond Circle, Bengaluru", client: "Goel Infrastructure Pvt. Ltd." }),
