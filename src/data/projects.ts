@@ -81,7 +81,7 @@ export const projects: Project[] = [
   p("jyothi-shettar", null, { title: "Residence at Hegde Nagar", category: "residential", location: "Hegde Nagar, Bengaluru", client: "Mrs. Jyothi Shettar", architect: "Mr. Guru Hiremath" }),
   p("raghavendra-rao", null, { title: "Residence at Kempapura", category: "residential", location: "Kempapura, Bengaluru", client: "Mr. Raghavendra Rao", architect: "Mr. Prashanth Naik, Naik Associates" }),
   p("kumar", "kurubarahalli-kumar", { title: "Residence at Kurubarahalli", category: "residential", location: "Kurubarahalli, Bengaluru", client: "Mr. Kumar", architect: "Mr. Rajesh Mahan, Mahan Architects" }),
-  p("pritesh-salian", null, { title: "Residence at Visvesvaraya Layout", category: "residential", location: "Visvesvaraya Layout, Bengaluru", client: "Mr. Pritesh Salian", architect: "SB Constructions" }),
+  p("pritesh-salian", "visvesvaraya-layout-pritesh-salian", { title: "Residence at Visvesvaraya Layout", category: "residential", location: "Visvesvaraya Layout, Bengaluru", client: "Mr. Pritesh Salian", architect: "SB Constructions" }),
   p("ravi", "kr-puram-ravi", { title: "Residence at KR Puram", category: "residential", location: "KR Puram, Bengaluru", client: "Dr. Ravi", architect: "Mr. Shrireesh Madalagi" }),
   p("manjunath-dj", null, { title: "Residence at Kannur", category: "residential", location: "Kannur", client: "Mr. Manjunath DJ" }),
   p("manjunath-horatti", null, { title: "Residence at Kannur", category: "residential", location: "Kannur", client: "Mr. Manjunath Horatti", architect: "SB Constructions" }),
