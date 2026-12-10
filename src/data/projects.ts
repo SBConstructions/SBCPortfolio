@@ -68,7 +68,7 @@ export const projects: Project[] = [
   p("ashok", null, { title: "Residence at JP Nagar 2nd Phase", category: "residential", location: "JP Nagar 2nd Phase, Bengaluru", client: "Mr. Ashok", architect: "Mr. Girish and Dupa" }),
   p("pushpavathy", null, { title: "Residence at Banaswadi", category: "residential", location: "Banaswadi, Bengaluru", client: "Mrs. Pushpavathy", architect: "Mahan Architects" }),
   p("asha", null, { title: "Residence at Rajanukunte", category: "residential", location: "Rajanukunte", client: "Mrs. Asha", architect: "RK Consultants" }),
-  p("meena", null, { title: "Industrial Project at Indiranagar", category: "industrial", location: "Indiranagar, Bengaluru", client: "Mrs. Meena", architect: "Vivek, Envisage" }),
+  p("meena", null, { title: "Diagnostic Center", category: "commercial", location: "Indiranagar, Bengaluru", client: "Mrs. Meena", architect: "Vivek, Envisage" }),
   p("manjappa", null, { title: "Residence at Shivamogga", category: "residential", location: "Shivamogga", client: "Mr. Manjappa", architect: "SB Constructions" }),
   p("manjunath-c", "sahakarnagar-manjunath-c", { title: "Residence at Sahakarnagar", category: "residential", location: "Sahakarnagar, Bengaluru", client: "Mr. Manjunath C" }),
   p("ashok-sharoff", null, { title: "Residence at Anandnagar", category: "residential", location: "Anandnagar, Bengaluru", client: "Mr. Ashok Sharoff", architect: "Mr. Satish and Mr. Prabhu Patil" }),
