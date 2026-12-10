@@ -51,7 +51,7 @@ function Index() {
           <h1 className="mt-4 max-w-3xl text-5xl font-bold leading-[1.05] md:text-7xl">{company.tagline}</h1>
           <p className="mt-6 max-w-xl text-lg opacity-85">Residential, commercial and industrial construction — from masonry and plumbing to electrical, fabrication and interiors.</p>
           <div className="mt-10 grid max-w-lg grid-cols-3 gap-6 border-t border-primary/40 pt-6">
-            {[["20+", "Years experience"], ["50+", "Projects delivered"], ["3", "Sectors"]].map(([n, l]) => (
+            {[["20+", "Years experience"], ["70+", "Projects delivered"], ["3", "Sectors"]].map(([n, l]) => (
               <div key={l}><div className="font-display text-3xl text-primary">{n}</div><div className="text-xs uppercase tracking-wider opacity-75">{l}</div></div>
             ))}
           </div>
