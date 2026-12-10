@@ -71,7 +71,7 @@ export const projects: Project[] = [
   p("meena", null, { title: "Diagnostic Center", category: "commercial", location: "Indiranagar, Bengaluru", client: "Mrs. Meena", architect: "Vivek, Envisage" }),
   p("manjappa", null, { title: "Residence at Shivamogga", category: "residential", location: "Shivamogga", client: "Mr. Manjappa", architect: "SB Constructions" }),
   p("manjunath-c", "sahakarnagar-manjunath-c", { title: "Residence at Sahakarnagar", category: "residential", location: "Sahakarnagar, Bengaluru", client: "Mr. Manjunath C" }),
-  p("ashok-sharoff", null, { title: "Residence at Anandnagar", category: "residential", location: "Anandnagar, Bengaluru", client: "Mr. Ashok Sharoff", architect: "Mr. Satish and Mr. Prabhu Patil" }),
+  p("ashok-sharoff", null, { title: "Residence at Anandnagar", category: "residential", location: "Anandnagar, Bengaluru", client: "Mr. Ashok Sharoff", architect: "Satish and Prabhu Architects" }),
   p("hemdev", "hulimavu-hemdev", { title: "Residence at Hulimavu", category: "residential", location: "Hulimavu, Bengaluru", client: "Mr. Hemdev", architect: "Mr. Prabhu Patil, Anmol Associates" }),
   p("kalyan", null, { title: "Residence at Mantri Lakeview", category: "residential", location: "Mantri Lakeview", client: "Mr. Kalyan", architect: "Mr. Harsha Nayak, Envisage" }),
   p("madhu-woodys", "talgatpura-madhu-woodys", { title: "Residence at Talgatpura", category: "residential", location: "Talgatpura, Bengaluru", client: "Mr. Madhu Woodys", architect: "Mr. Vageesh Naganur" }),
